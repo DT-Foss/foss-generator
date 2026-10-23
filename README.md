@@ -158,7 +158,7 @@ This generator is part of the Sovereign Causal Graph research on LLM-free scient
 
 ## License
 
-MIT License - see [LICENSE](LICENSE)
+PolyForm Noncommercial License 1.0.0. See [LICENSE](LICENSE). Commercial licenses: Wirkung Inc. (d.foss@ieee.org).
 
 ## Author
 
